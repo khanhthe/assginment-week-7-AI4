@@ -1,6 +1,6 @@
 # Bài tập buổi 8 – AI hoạt động như thế nào? (UET.AI2010)
 
-**Họ và tên:** ………………………  **MSSV:** ………………………  **Lớp:** ………………………
+**Họ và tên:** Nguyễn Thế Khanh  **MSSV:** 26022882  **Lớp:** AI4
 
 Bài làm gồm ba phần theo slide "Thảo luận và hoạt động": (1) trả lời hai câu thảo luận,
 (2) chạy k-NN và MLP trên bộ hoa Iris rồi so sánh độ chính xác trên tập kiểm tra,
