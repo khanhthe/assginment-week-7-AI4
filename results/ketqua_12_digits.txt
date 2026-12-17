@@ -1,0 +1,3 @@
+So mau: 1797 | dac trung: 64 | lop: 10
+Train acc: 1.0
+Test  acc: 0.976

@@ -1,0 +1,53 @@
+Tap train: 105 mau | Tap test: 45 mau
+
+=== Do chinh xac tren tap kiem tra (45 mau) ===
+k-NN (k=5), khong chuan hoa    accuracy = 0.978  (44/45 dung, 1 sai)
+k-NN (k=5), co chuan hoa       accuracy = 0.911  (41/45 dung, 4 sai)
+MLP (16, 8), co chuan hoa      accuracy = 0.956  (43/45 dung, 2 sai)
+
+--- k-NN (k=5), co chuan hoa ---
+Ma tran nham lan (hang = thuc te, cot = du doan):
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  4 11]]
+              precision    recall  f1-score   support
+
+      setosa      1.000     1.000     1.000        15
+  versicolor      0.789     1.000     0.882        15
+   virginica      1.000     0.733     0.846        15
+
+    accuracy                          0.911        45
+   macro avg      0.930     0.911     0.910        45
+weighted avg      0.930     0.911     0.910        45
+
+
+--- MLP (16, 8), co chuan hoa ---
+Ma tran nham lan (hang = thuc te, cot = du doan):
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  2 13]]
+              precision    recall  f1-score   support
+
+      setosa      1.000     1.000     1.000        15
+  versicolor      0.882     1.000     0.938        15
+   virginica      1.000     0.867     0.929        15
+
+    accuracy                          0.956        45
+   macro avg      0.961     0.956     0.955        45
+weighted avg      0.961     0.956     0.955        45
+
+
+=== Kiem tra cheo 5 phan (toan bo 150 mau; chuan hoa nam trong pipeline) ===
+Cay quyet dinh  0.960 +/- 0.025
+k-NN (k=5)      0.960 +/- 0.025
+MLP (16, 8)     0.967 +/- 0.030
+
+=== Lap lai 20 lan chia train/test khac nhau (random_state = 0..19) ===
+k-NN (k=5), khong chuan hoa    trung binh = 0.966 | do lech chuan = 0.025 | thap nhat = 0.911 | cao nhat = 1.000
+k-NN (k=5), co chuan hoa       trung binh = 0.951 | do lech chuan = 0.033 | thap nhat = 0.889 | cao nhat = 1.000
+MLP (16, 8)                    trung binh = 0.969 | do lech chuan = 0.026 | thap nhat = 0.911 | cao nhat = 1.000
+MLP so voi k-NN (k=5), khong chuan hoa: thang 4/20 | hoa 14/20 | thua 2/20 lan
+MLP so voi k-NN (k=5), co chuan hoa: thang 13/20 | hoa 5/20 | thua 2/20 lan
+
+=== Thoi gian huan luyen (1 lan) === k-NN: 0.6 ms | MLP: 128.6 ms
+So tham so cua MLP (16,8): 243
